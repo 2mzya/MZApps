@@ -1,0 +1,53 @@
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # Publish only the public files (no .github, no dotfiles) from a clean copy.
+      - name: Stage site
+        run: |
+          mkdir _site
+          tar --exclude='./_site' --exclude='./.git' --exclude='./.github' \
+              --exclude='./.gitignore' --exclude='./README.md' -cf - . | tar -xf - -C _site
+
+      # CP/firebase-config.js is a committed file (it holds no secret). This step only
+      # puts the FIREBASE_CONFIG secret into it, base64-encoded so ANY text works:
+      # JSON, a JS object, the Firebase console snippet, .env lines, or base64.
+      # The file itself works out the format in the browser; nothing is validated here.
+      - name: Inject FIREBASE_CONFIG secret
+        env:
+          FIREBASE_CONFIG: ${{ secrets.FIREBASE_CONFIG }}
+        run: |
+          if [ -z "$FIREBASE_CONFIG" ]; then
+            echo "::warning::Secret FIREBASE_CONFIG is empty; the control panel (CP) will show a 'config missing' message."
+            exit 0
+          fi
+          B64=$(printf '%s' "$FIREBASE_CONFIG" | base64 -w0)
+          sed -i "s|__FIREBASE_CONFIG_B64__|$B64|" _site/CP/firebase-config.js
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

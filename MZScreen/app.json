@@ -1,0 +1,120 @@
+{
+ "name": "MZScreen",
+ "order": 2,
+ "icon": "icon.png",
+ "tagline": "An elegant clock screen with Hijri date and adhkar",
+ "description": "Turn your screen into a beautiful clock with Arabic calligraphy fonts, Hijri and Gregorian dates and gentle adhkar. It starts by itself when the device is idle.",
+ "googlePlay": "https://play.google.com/store/apps/details?id=com.mz.screen",
+ "chips": [
+  "Free, no ads",
+  "No account",
+  "Arabic fonts",
+  "Hijri date"
+ ],
+ "downloads": [
+  {
+   "label": "Universal",
+   "file": "MZScreen.apk",
+   "note": "Works on all devices",
+   "recommended": true
+  },
+  {
+   "label": "arm64-v8a",
+   "file": "MZScreen-arm64.apk",
+   "note": "Most modern phones (64-bit)"
+  },
+  {
+   "label": "armeabi-v7a",
+   "file": "MZScreen-arm32.apk",
+   "note": "Older phones (32-bit)"
+  },
+  {
+   "label": "x86_64",
+   "file": "MZScreen-x86_64.apk",
+   "note": "Emulators and Intel devices"
+  }
+ ],
+ "groups": [
+  {
+   "title": "Clock & Date",
+   "features": [
+    {
+     "title": "Arabic calligraphy clock",
+     "summary": "Large, clear time in Kufi, Ruqaa and Thuluth styles.",
+     "how": "A big clock readable from a distance, for your desk, bedside or any screen you leave on."
+    },
+    {
+     "title": "Hijri & Gregorian dates",
+     "summary": "Both calendars with Arabic month names.",
+     "how": "The screen shows the Gregorian and Hijri date next to the time."
+    },
+    {
+     "title": "Adhkar on screen",
+     "summary": "Short remembrances and salawat shown quietly with the clock.",
+     "how": "Phrases such as salawat on the Prophet ﷺ and tasbih appear alongside the clock."
+    }
+   ]
+  },
+  {
+   "title": "Control",
+   "features": [
+    {
+     "title": "Auto-start when idle",
+     "summary": "The clock opens by itself after a period of inactivity.",
+     "how": "After the idle timer ends the clock appears. **If audio or media is playing, it does not interrupt.** It also resumes after a reboot."
+    },
+    {
+     "title": "One-key control",
+     "summary": "Show or hide the clock without touching the screen.",
+     "how": "Press a key on your device remote or a connected keyboard to toggle the clock."
+    },
+    {
+     "title": "Keep awake & dim",
+     "summary": "The screen stays on while the clock shows, with dimming for night.",
+     "how": "The app prevents the screen from sleeping and lets you dim brightness. For best results allow it to ignore **battery optimisation**."
+    }
+   ]
+  },
+  {
+   "title": "Privacy & Updates",
+   "features": [
+    {
+     "title": "Your data stays with you",
+     "summary": "No accounts, no ads, no data collection.",
+     "how": "The internet is used only to **check for updates** and read a few public settings."
+    },
+    {
+     "title": "Easy updates",
+     "summary": "Notifies you of new versions and installs with your approval.",
+     "how": "If an update exists, the app asks permission, then picks the right file for your CPU (arm32, arm64 or x86_64)."
+    }
+   ]
+  }
+ ],
+ "permissions": [
+  {
+   "name": "Internet",
+   "why": "Check for and download updates."
+  },
+  {
+   "name": "Install packages",
+   "why": "Install updates after you approve."
+  },
+  {
+   "name": "Exact alarms",
+   "why": "Start the clock when the idle time ends."
+  },
+  {
+   "name": "Run at startup",
+   "why": "Resume the clock after reboot."
+  },
+  {
+   "name": "Ignore battery optimisation",
+   "why": "Stop the system from killing the app in the background."
+  },
+  {
+   "name": "Wake lock",
+   "why": "Keep the screen on while the clock is shown."
+  }
+ ]
+}
