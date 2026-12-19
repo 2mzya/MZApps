@@ -1,0 +1,138 @@
+{
+ "name": "MZScreen",
+ "order": 2,
+ "icon": "icon.png",
+ "tagline": "An elegant clock screen with Hijri date and adhkar",
+ "description": "Turn any screen into a beautiful clock with Arabic calligraphy fonts, Hijri and Gregorian dates and gentle adhkar. It opens by itself when the device has been idle, and it never interrupts audio.",
+ "googlePlay": "https://play.google.com/store/apps/details?id=com.mz.screen",
+ "chips": [
+  "Free, no ads",
+  "No account",
+  "Arabic calligraphy",
+  "Hijri date"
+ ],
+ "groups": [
+  {
+   "title": "Clock & Date",
+   "features": [
+    {
+     "title": "Arabic calligraphy clock",
+     "summary": "A large, clear time in an Arabic calligraphy style.",
+     "how": "A big clock readable from a distance, for your desk, bedside or any screen you leave on. Works in portrait and landscape."
+    },
+    {
+     "title": "Hijri & Gregorian dates",
+     "summary": "Both calendars with Arabic month names.",
+     "how": "The screen shows the Gregorian and Hijri date under the time. The Hijri date can be shifted by a day or two to match your local moon sighting."
+    },
+    {
+     "title": "Adhkar on screen",
+     "summary": "A short dhikr at the top and a salawat line under the date.",
+     "how": "The two lines (shown in Ruqaa, Kufi or Thuluth calligraphy) can be updated from time to time without an app update, and the app has a built-in default for each.",
+     "tag": "Reads public settings online"
+    }
+   ]
+  },
+  {
+   "title": "Control",
+   "features": [
+    {
+     "title": "Opens when idle",
+     "summary": "The clock opens by itself after 4 minutes without activity.",
+     "how": "Any touch or key press restarts the timer. **If audio or media is playing, it does not open** and waits another 4 minutes."
+    },
+    {
+     "title": "Black screen mode",
+     "summary": "Hide the clock with one tap or one key.",
+     "how": "Tap the screen, or press the **1** key on a keyboard or remote, to switch to a black screen that shows only the dhikr line. Tap or press again to bring the clock back."
+    },
+    {
+     "title": "Keeps the screen on",
+     "summary": "The screen stays on while the clock is shown.",
+     "how": "The app prevents the screen from sleeping and hides the system bars for a clean full-screen view. For best results allow it to ignore **battery optimisation** in your device settings."
+    }
+   ]
+  },
+  {
+   "title": "Updates & Privacy",
+   "features": [
+    {
+     "title": "Updates through Google Play",
+     "summary": "New versions are installed by Google Play.",
+     "how": "When a new version is available the app can ask you to update, and the download always comes from **Google Play**."
+    },
+    {
+     "title": "Your data stays with you",
+     "summary": "No accounts, no ads, no data collection.",
+     "how": "The internet is used only to read the few public settings above. Nothing about you is sent to us."
+    }
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "name": "Clock screen",
+   "summary": "Dhikr line, large time, Gregorian and Hijri date, and a salawat line."
+  },
+  {
+   "name": "Black screen",
+   "summary": "Only the dhikr line on a black background, for dark rooms."
+  },
+  {
+   "name": "Update screen",
+   "summary": "Shown only when a new version is required, with a button to update on Google Play."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is MZScreen free?",
+   "a": "Yes. It is free, has no ads and does not need an account."
+  },
+  {
+   "q": "Why does the clock open by itself?",
+   "a": "After 4 minutes without a touch or key press the app opens the clock, like a screensaver. It will not open while music, video or any other audio is playing."
+  },
+  {
+   "q": "How do I hide the clock?",
+   "a": "Tap the screen or press the **1** key to switch to the black screen. Do the same again to return."
+  },
+  {
+   "q": "How do I stop the screen going to sleep or the app being closed?",
+   "a": "The app keeps the screen on while it is open. If your device closes it in the background, turn off battery optimisation for MZScreen in your device settings."
+  },
+  {
+   "q": "Can I change the font or the text on screen?",
+   "a": "The fonts and the two lines of text are chosen by the developer and updated online, so they can change without an app update. The app always has a built-in default."
+  },
+  {
+   "q": "The Hijri date is a day off. Can it be fixed?",
+   "a": "Yes. The Hijri date can be shifted by a day or two to follow the local moon sighting, and this is updated online."
+  },
+  {
+   "q": "Does the app collect my data?",
+   "a": "No. See the [Privacy Policy](privacy/). The only connection is to read a few public settings."
+  },
+  {
+   "q": "Why am I asked to update the app?",
+   "a": "When a required version is published, the app shows an update screen that takes you to Google Play."
+  }
+ ],
+ "permissions": [
+  {
+   "name": "Internet",
+   "why": "Read a few public app settings."
+  },
+  {
+   "name": "Exact alarms",
+   "why": "Open the clock when the idle time ends."
+  },
+  {
+   "name": "Run at startup",
+   "why": "Lets the system tell the app that the device finished starting."
+  },
+  {
+   "name": "Wake lock",
+   "why": "Keep the screen on while the clock is shown."
+  }
+ ]
+}

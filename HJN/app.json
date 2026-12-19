@@ -1,0 +1,179 @@
+{
+ "name": "HJN",
+ "order": 3,
+ "icon": "icon.png",
+ "tagline": "هجن · Multiplayer Arabic party games in your browser",
+ "description": "HJN (هجن) is an Arabic multiplayer games platform. Create a room, pick the games, vote on the difficulty, risk your points and compete for first place. It runs in any browser, with nothing to install.",
+ "webApp": "https://2mzya.github.io/HJN-Game/",
+ "webLabel": "Play HJN",
+ "chips": [
+  "Web app",
+  "Multiplayer",
+  "10 games",
+  "Arabic",
+  "Tournaments",
+  "No install"
+ ],
+ "groups": [
+  {
+   "title": "Rooms & Play",
+   "features": [
+    {
+     "title": "Private and public rooms",
+     "summary": "Create a room and share its code, or join one by code.",
+     "how": "The host sets the room name, the player limit (2 to 50) and whether the room is **public** so it appears in the public rooms list. The host picks the games and rules, then starts the session.",
+     "tag": "Needs internet"
+    },
+    {
+     "title": "Rounds, voting and risk",
+     "summary": "Normal rounds, then an optional final round with a vote and a secret wager.",
+     "how": "After the normal rounds, everyone **votes on the difficulty**, then each player secretly **risks part of their points**. A correct answer in the final challenge wins the wager (or a multiple of it, by difficulty). A wrong answer loses it."
+    },
+    {
+     "title": "Fair scoring",
+     "summary": "The host counts the points, so they cannot be edited from a player's browser.",
+     "how": "Answers stay hidden until the round ends, and speed can earn bonus points. Rankings and statistics belong to the room only."
+    },
+    {
+     "title": "Tournaments",
+     "summary": "Run a multi-match tournament, each match in its own room.",
+     "how": "Choose cumulative points, knockout, groups or a mixed format. Each match is played in a separate room with its own host, and the tournament host approves the result. Join a tournament with its code.",
+     "tag": "Needs internet"
+    }
+   ]
+  },
+  {
+   "title": "The Games",
+   "features": [
+    {
+     "title": "Word & knowledge games",
+     "summary": "حيوان جماد نبات, تحدي الكلمات, أكمل المثل, صح أم خطأ and تحدي الألغاز.",
+     "how": "Fill categories with words that start with the chosen letter, write as many valid words as you can, complete famous proverbs, judge true or false statements, and solve riddles. Harder questions are worth more points."
+    },
+    {
+     "title": "Speed & memory",
+     "summary": "من الأسرع؟ and الذاكرة.",
+     "how": "In **من الأسرع؟** the first correct answer earns the most points. In **الذاكرة** you memorise the items that appear, then pick them from distractors after they disappear."
+    },
+    {
+     "title": "Social & role games",
+     "summary": "من أنا؟, خمّن الكلمة and الرسم والتخمين.",
+     "how": "In **من أنا؟** one player does not know their identity and asks yes/no questions. In **خمّن الكلمة** a player hints at a secret word without saying it. In **الرسم والتخمين** you draw the secret word so the others guess it fast."
+    },
+    {
+     "title": "Settings for the host",
+     "summary": "Rounds, time, points, difficulty and notifications are all adjustable.",
+     "how": "Set the number of rounds and the time per round, the points for correct, wrong and fast answers, the starting points, the tie rule and the risk options. You can also choose which room notifications players see."
+    }
+   ]
+  },
+  {
+   "title": "Profile & Privacy",
+   "features": [
+    {
+     "title": "Display name and optional photo",
+     "summary": "Pick a name (up to 20 characters) and, if you want, a photo.",
+     "how": "Your profile is saved in your browser. The name and photo are shared with the other players in rooms and tournaments you join. A photo is resized to a small 200 px picture. Use **مسح بياناتي من هذا المتصفح** on the home screen to clear your profile and room history from this browser."
+    },
+    {
+     "title": "No account, no ads",
+     "summary": "You sign in anonymously, with no email or password.",
+     "how": "HJN connects to Google Firebase to run rooms and fonts load from Google Fonts. See the Privacy Policy for the details."
+    },
+    {
+     "title": "Local practice mode",
+     "summary": "Try the game without Firebase by opening several tabs.",
+     "how": "Open the game with **تجربة محلية بدون Firebase**. Each browser tab acts as a different player on your own device."
+    }
+   ]
+  }
+ ],
+ "permissions": [
+  {
+   "name": "Internet",
+   "why": "Needed for rooms, tournaments and fonts. The local practice mode works without Firebase."
+  },
+  {
+   "name": "Browser storage",
+   "why": "Keeps your profile and recent rooms in your browser until you clear them."
+  },
+  {
+   "name": "Photos (optional)",
+   "why": "Only if you choose a profile photo. The file you pick is resized in your browser."
+  }
+ ],
+ "screens": [
+  {
+   "name": "Home",
+   "summary": "Your profile, create or join a room, public rooms and recent rooms."
+  },
+  {
+   "name": "Room lobby",
+   "summary": "Players, ready status, chosen games and the host's settings."
+  },
+  {
+   "name": "Game round",
+   "summary": "The question, the timer and live answers from other players."
+  },
+  {
+   "name": "Results",
+   "summary": "Round and final rankings with points."
+  },
+  {
+   "name": "Tournament",
+   "summary": "Brackets, groups and match rooms."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do I need to install or sign up?",
+   "a": "No. HJN runs in your browser and signs you in anonymously. You only choose a display name."
+  },
+  {
+   "q": "Is there an Android app?",
+   "a": "Not yet. HJN is a web app that works on phones, tablets and computers. Open it from the **Play HJN** button."
+  },
+  {
+   "q": "How do I play with friends?",
+   "a": "Create a room, then use **Copy code** or **Copy join link** in the lobby. Friends open the link, or enter the code on the home screen, and join. Public rooms also appear in the public rooms list."
+  },
+  {
+   "q": "How many players can join?",
+   "a": "The host sets the limit from 2 to 50 players."
+  },
+  {
+   "q": "How are points counted?",
+   "a": "The host's browser counts the points. Answers stay hidden until the round ends, and fast answers can earn bonus points."
+  },
+  {
+   "q": "What is the risk round?",
+   "a": "After the normal rounds, players vote on the difficulty and secretly risk part of their points. A correct answer wins the wager (or a multiple of it), and a wrong one loses it."
+  },
+  {
+   "q": "Can I try it alone?",
+   "a": "Yes. Open **تجربة محلية بدون Firebase** on the home screen and use several browser tabs as different players on your own device."
+  },
+  {
+   "q": "What does HJN store about me?",
+   "a": "Your name and optional photo are kept in your browser and shared with players in your room. See the [Privacy Policy](privacy/). You can clear your data from the home screen."
+  }
+ ],
+ "shots": [
+  {
+   "file": "01-home.png",
+   "caption": "Home"
+  },
+  {
+   "file": "03-games.png",
+   "caption": "The 10 games"
+  },
+  {
+   "file": "02-lobby.png",
+   "caption": "Room lobby"
+  },
+  {
+   "file": "04-room-settings.png",
+   "caption": "Host settings"
+  }
+ ]
+}
