@@ -1,0 +1,264 @@
+{
+ "name": "MZIslamic",
+ "order": 1,
+ "icon": "icon.png",
+ "tagline": "Your complete Islamic life companion",
+ "description": "The full Quran with tafsir and recitations, prayer times, adhan, qibla, adhkar, a worship tracker and more, in one free app in Arabic and English. No ads, no account, and your data stays on your device.",
+ "googlePlay": "https://play.google.com/store/apps/details?id=com.mz.islamic",
+ "chips": [
+  "Free, no ads",
+  "No account",
+  "Data stays on device",
+  "Full Quran",
+  "Adhan & Qibla",
+  "Arabic & English"
+ ],
+ "groups": [
+  {
+   "title": "Holy Quran",
+   "features": [
+    {
+     "title": "Complete Mushaf",
+     "summary": "Clear Quran pages with fast navigation by surah, juz, hizb and page.",
+     "how": "The text follows the Hafs narration (Tanzil). The app remembers where you stopped. Turn on **comfort mode** for a warm paper background, **keep screen on** while reading, and change the Mushaf text size."
+    },
+    {
+     "title": "Search",
+     "summary": "Search by word, surah name, verse number, juz or page.",
+     "how": "Type a word, a surah name, a reference like **2:255** or **juz 5**. Your recent searches are kept on your device and you can clear them."
+    },
+    {
+     "title": "Bookmarks & highlights",
+     "summary": "Mark the verses and pages that matter to you.",
+     "how": "Tap a verse to **bookmark** or **highlight** it, or bookmark the start of a page. Everything is listed in one screen."
+    },
+    {
+     "title": "Tafsir",
+     "summary": "Al-Muyassar tafsir for every verse, with links to more tafsir.",
+     "how": "Tap a verse to read **Al-Tafsir al-Muyassar** (King Fahd Complex, via QuranEnc). It is downloaded once per surah and then works offline. Other tafsirs open on the King Saud University Quran website.",
+     "tag": "Needs internet once per surah"
+    },
+    {
+     "title": "Audio Quran",
+     "summary": "Choose a reciter, listen, and download surahs for offline use.",
+     "how": "Search reciters by name or riwaya (list from mp3quran.net), repeat a surah, set a **sleep timer** and listen with the screen off, with lock-screen controls. Delete downloads any time from the **Storage** screen.",
+     "tag": "Needs internet to stream or download"
+    }
+   ]
+  },
+  {
+   "title": "Daily Wird & Memorisation",
+   "features": [
+    {
+     "title": "Khatmah & daily wird",
+     "summary": "Start a khatmah and choose how many days to finish it.",
+     "how": "The app works out your daily portion and shows where to start and stop. Turn on a **wird start alarm or notification** and mark the wird as finished in one tap."
+    },
+    {
+     "title": "Memorisation plans",
+     "summary": "Pick a surah, mark what you memorised and get review dates.",
+     "how": "Set a **daily memorisation target**, follow your progress for each plan and get **revision reminders** for what is due."
+    },
+    {
+     "title": "Voice recitation check",
+     "summary": "Recite from memory and see corrections.",
+     "how": "Tap start and recite. You can **hide the text while reciting**; afterwards it appears with corrections and a score. Uses your device's speech recognition and needs microphone permission."
+    }
+   ]
+  },
+  {
+   "title": "Prayer & Qibla",
+   "features": [
+    {
+     "title": "Prayer times",
+     "summary": "Times for your location, calculated on your device without internet.",
+     "how": "Use **GPS** or enter coordinates. Choose from **10 calculation methods** (Umm al-Qura, Muslim World League, Egyptian General Authority, Karachi, ISNA, Kuwait, Qatar, Dubai, Singapore, Diyanet Turkey), the Asr method (standard or Hanafi), adjust each prayer by minutes and shift the Hijri date by days."
+    },
+    {
+     "title": "Adhan & alerts",
+     "summary": "Adhan from famous muezzins, your own link, or the system sound.",
+     "how": "Browse the **adhan library** (for example Makkah, Madinah, Al-Aqsa, Mishary Alafasy, Nasser Al Qatami, Kuwait and Dubai), download the ones you like, or add a **direct link**. Add a reminder before each prayer, a **loud repeating alarm**, send a **test alert**, and use the home-screen **widget** with the next prayer and countdown. Alerts are rescheduled after a reboot or an app update.",
+     "tag": "Library needs internet"
+    },
+    {
+     "title": "Qibla compass",
+     "summary": "Direction to the Kaaba and the distance to it.",
+     "how": "Rotate your phone until the arrow points up. Needs a compass sensor."
+    }
+   ]
+  },
+  {
+   "title": "Adhkar & Knowledge",
+   "features": [
+    {
+     "title": "Adhkar & duas",
+     "summary": "Morning, evening, sleep and more, with references and grading.",
+     "how": "Browse the adhkar, search them, save **favourites** and add your own **custom dhikr**. Turn on **periodic adhkar** reminders (a random or chosen dhikr every few minutes) and morning and evening reminders."
+    },
+    {
+     "title": "Tasbeeh & Names of Allah",
+     "summary": "A digital tasbeeh with a daily goal, plus the 99 Names.",
+     "how": "Count with one tap, set a target and rounds, and reset any time. Read the meaning of each of the Names of Allah."
+    },
+    {
+     "title": "Stories & Seerah",
+     "summary": "Stories and the Prophet's life, with references.",
+     "how": "Each story lists its **references** and the **lesson** to take from it."
+    },
+    {
+     "title": "Islamic library",
+     "summary": "Quick links to trusted Islamic websites.",
+     "how": "Open Dorar, Sunnah.com, QuranEnc, IslamWeb and other well-known sources, or search IslamWeb for a question. These links open outside the app.",
+     "tag": "Needs internet"
+    }
+   ]
+  },
+  {
+   "title": "Worship & Calendar",
+   "features": [
+    {
+     "title": "Worship tracker",
+     "summary": "Log prayers, sunnah, Surat al-Kahf on Friday and your own goals.",
+     "how": "See the last 7 days, a 30-day average and your prayer streak, and copy a detailed **CSV report**. Your log is **private and stored only on your device**."
+    },
+    {
+     "title": "Fasting & charity trackers",
+     "summary": "Record the days you fasted and the charity you gave.",
+     "how": "The fasting tracker shows Hijri and Gregorian dates and can remind you the evening before a recommended fast. The charity tracker records the amount, currency and category."
+    },
+    {
+     "title": "Reports & statistics",
+     "summary": "Numbers and charts for your worship, with a CSV export."
+    },
+    {
+     "title": "Hijri calendar & occasions",
+     "summary": "Upcoming Islamic occasions and recommended fasting days.",
+     "how": "See Ramadan, the Eids, the white days, Ashura and more, and move between months."
+    },
+    {
+     "title": "Zakat calculator",
+     "summary": "Estimate zakat on gold, silver or trade goods.",
+     "how": "Enter the gram price and your assets. Nisab is based on gold (85 g) or silver (595 g) and 2.5% applies to the net amount, with optional debt deduction. Guidance only, not a fatwa."
+    },
+    {
+     "title": "Backup & restore",
+     "summary": "Keep a copy of your data and move it to another device.",
+     "how": "Copy your data to the clipboard, save it yourself, then paste it to restore. It includes bookmarks, khatmahs, memorisation, tracker, tasbeeh, favourites and settings. Nothing is uploaded."
+    }
+   ]
+  },
+  {
+   "title": "Made for everyone",
+   "features": [
+    {
+     "title": "Arabic & English",
+     "summary": "The whole app in either language.",
+     "how": "Switch the language in **Settings**. Choose light, dark or automatic theme and the app text size."
+    },
+    {
+     "title": "Your data stays with you",
+     "summary": "No accounts, no ads, no tracking.",
+     "how": "The internet is used only for features you open (tafsir, audio, adhan library) and for update checks. Updates arrive through **Google Play**."
+    }
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "name": "Home",
+   "summary": "Next prayer with countdown, continue reading, daily Quran wird, dhikr of the day and today's worship."
+  },
+  {
+   "name": "Quran",
+   "summary": "Mushaf reader, search, bookmarks and audio Quran."
+  },
+  {
+   "name": "Prayer",
+   "summary": "Daily prayer times, location, calculation method, adhan and alerts."
+  },
+  {
+   "name": "Azkar",
+   "summary": "Adhkar, duas, favourites and periodic adhkar."
+  },
+  {
+   "name": "My Journey",
+   "summary": "Khatmah, memorisation, trackers, stories, statistics, Names of Allah, zakat, tasbeeh, qibla, calendar, library and settings."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is MZIslamic really free?",
+   "a": "Yes. It is free, has no ads and no in-app purchases, and does not need an account."
+  },
+  {
+   "q": "Does the app collect or upload my data?",
+   "a": "No. Bookmarks, khatmahs, trackers and settings stay on your device. Your location is used on the device to calculate prayer times and qibla and is never sent to us. See the [Terms & Privacy Policy](privacy/) for details."
+  },
+  {
+   "q": "Does it work without internet?",
+   "a": "Yes for the Quran text, prayer times, qibla, adhkar, trackers and downloaded recitations or adhan. Internet is only needed to stream or download audio, fetch tafsir (once per surah), load the adhan library and check for updates."
+  },
+  {
+   "q": "Why are my prayer times a minute or two different from my mosque?",
+   "a": "Times are calculated on your device from your location and the method you choose. Pick the method your country uses, then fine-tune each prayer by minutes in Prayer settings."
+  },
+  {
+   "q": "The adhan or reminders do not play on time. What can I do?",
+   "a": "Allow notifications and exact alarms for MZIslamic, and remove battery optimisation for the app, since some phones stop background apps. Use **Send a test alert now** in the adhan settings to check. Very long adhan files may be cut by some phones, so a shorter one may work better."
+  },
+  {
+   "q": "How do I change the language or the theme?",
+   "a": "Open **My Journey → Settings → Appearance & language**. You can use Arabic or English and light, dark or automatic mode."
+  },
+  {
+   "q": "How does the voice recitation check work?",
+   "a": "It uses your phone's own speech recognition after you tap start. MZIslamic does not record or keep audio. The microphone permission is used only for this feature."
+  },
+  {
+   "q": "How do I move my data to a new phone?",
+   "a": "Go to **Settings → Backup & restore**, copy your data, save it somewhere safe, then paste it on the new phone with **Restore**."
+  },
+  {
+   "q": "Is the zakat calculator a fatwa?",
+   "a": "No. It is only a guide to help you estimate. Ask a qualified scholar if you are unsure."
+  }
+ ],
+ "permissions": [
+  {
+   "name": "Location",
+   "why": "Prayer times and qibla, processed on your device and never sent."
+  },
+  {
+   "name": "Notifications",
+   "why": "Adhan, wird, adhkar and reminders."
+  },
+  {
+   "name": "Exact alarms",
+   "why": "To fire adhan and reminders on time."
+  },
+  {
+   "name": "Microphone",
+   "why": "Voice recitation check only, and only when you start it."
+  },
+  {
+   "name": "Internet",
+   "why": "Fetch content you ask for (audio, tafsir, adhan library) and check for updates."
+  },
+  {
+   "name": "Foreground service (media playback)",
+   "why": "Keep recitation playing with the screen off."
+  },
+  {
+   "name": "Run at startup",
+   "why": "Reschedule adhan and reminders after a reboot."
+  },
+  {
+   "name": "Storage (Android 9 and older)",
+   "why": "Save the verse images you export."
+  },
+  {
+   "name": "Vibration & wake lock",
+   "why": "Tasbeeh, alerts and keeping the screen on while reading."
+  }
+ ]
+}
