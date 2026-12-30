@@ -1,0 +1,16 @@
+{
+  "version": "kfgqpc-hafs-qcf-v1-2026-12-28",
+  "enabled": true,
+  "glyphVersion": "v1",
+  "sourceAr": "مجمع الملك فهد لطباعة المصحف الشريف (نص حفص وخطوط QCF) عبر Quran Foundation، والترجمة الإنجليزية Pickthall عبر AlQuran Cloud",
+  "sourceEn": "King Fahd Glorious Quran Printing Complex (Hafs text and QCF fonts) via Quran Foundation; Pickthall English translation via AlQuran Cloud",
+  "officialUrl": "https://qurancomplex.gov.sa",
+  "licenseAr": "خطوط ونص المجمع: استعمال ونسخ وتوزيع مجانًا دون بيع أو تعديل، والحقوق لمجمع الملك فهد. تسري شروط Quran Foundation على واجهتها، وترجمة Pickthall عبر Tanzil/AlQuran Cloud.",
+  "licenseEn": "KFGQPC text and fonts: free use, copying and distribution, with no sale or modification; rights remain with the Complex. Quran Foundation terms apply to its API; Pickthall translation via Tanzil/AlQuran Cloud.",
+  "chaptersUrl": "https://api.quran.com/api/v4/chapters?language=en",
+  "versesUrlTemplate": "https://api.quran.com/api/v4/verses/by_chapter/{chapter}?words=true&word_fields=code_v1,code_v2,v1_page,v2_page,line_v1,line_v2,text_qpc_hafs&fields=text_qpc_hafs&per_page=50&page={page}",
+  "translationUrl": "https://api.alquran.cloud/v1/quran/en.pickthall",
+  "fontUrlTemplate": "https://verses.quran.foundation/fonts/quran/hafs/v1/ttf/p{page}.ttf",
+  "bsmlFontUrl": "https://qurancomplex.gov.sa/TTF/QCF_BSML.TTF",
+  "bsmlCode": "#\"!"
+}

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MZApps CP</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="color-scheme" content="dark light" />
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("mzapps_cp_theme"); } catch (_) {}
+      if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.dataset.theme = t;
+    })();
+    function toggleTheme() {
+      var t = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+      try { localStorage.setItem("mzapps_cp_theme", t); } catch (_) {}
+    }
+  </script>
+  <link rel="icon" href="../MZIslamic/icon.svg" />
+  <link rel="stylesheet" href="cp.css" />
+</head>
+<body>
+
+
+<div id="login-page">
+  <button type="button" class="theme-btn" onclick="toggleTheme()" aria-label="Theme">◐</button>
+  <div class="login-card">
+    <div class="login-logo">
+      <div class="icon">✦</div>
+      <div class="brand">MZ<span>Apps</span> CP</div>
+    </div>
+    <h2>Sign In</h2>
+    <p class="sub">Enter your MZApps credentials to continue</p>
+
+    <div class="error-box" id="login-error"></div>
+
+    <div class="field-group">
+      <label for="username-input">Username</label>
+      <div class="input-wrap">
+        <input type="text" id="username-input" placeholder="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" class="full-input" />
+      </div>
+    </div>
+
+    <div class="field-group">
+      <label for="password-input">Password</label>
+      <input type="password" id="password-input" class="full-input" placeholder="••••••••" autocomplete="current-password" />
+    </div>
+
+    <button class="btn-primary" id="login-btn" onclick="handleLogin()">Sign In</button>
+  </div>
+</div>
+
+
+<div id="dashboard-page">
+  <div class="topbar">
+    <div class="topbar-left">
+      <div class="icon">✦</div>
+      <div class="brand">MZ<span>Apps</span> CP</div>
+    </div>
+    <div class="topbar-right">
+      <button type="button" class="theme-btn" onclick="toggleTheme()" aria-label="Theme">◐</button>
+      <div class="user-pill">
+        <div class="dot"></div>
+        <span id="user-display">—</span>
+      </div>
+      <button class="btn-logout" onclick="handleLogout()">Sign Out</button>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="page-title">Control Panel</div>
+    <div class="page-sub">Manage all MZApps — content, display and updates — in real time.</div>
+
+    <div class="app-tabs" id="app-tabs"></div>
+    <div class="app-tabs sub-tabs" id="sub-tabs"></div>
+
+    <div class="status-bar" id="status-bar" role="status" aria-live="polite"></div>
+
+    <div class="card" id="legacy-box" style="display:none">
+      <div class="card-title">Update settings found in the old location</div>
+      <div class="card-desc" style="margin:6px 0 14px" id="legacy-text"></div>
+      <button class="btn-save" id="legacy-btn" onclick="migrateLegacy()">
+        <div class="spinner"></div>
+        <span class="btn-label">Copy to the new location</span>
+      </button>
+    </div>
+
+    <div id="screen-only">
+    <div class="card" data-tab="m1" hidden>
+      <div class="card-header">
+        <div class="card-icon blue">✦</div>
+        <div>
+          <div class="card-title">Message 1 — Top Display</div>
+          <div class="card-desc">The primary Arabic text shown at the top of the screen</div>
+        </div>
+      </div>
+
+      <div class="form-row single">
+        <div class="form-field">
+          <label for="m1-text">Text</label>
+          <textarea id="m1-text" rows="3" dir="rtl" placeholder="Arabic text..."></textarea>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="m1-font-size">Font Size</label>
+          <input type="number" id="m1-font-size" min="12" max="120" step="1" placeholder="42" />
+        </div>
+        <div class="form-field">
+          <label for="m1-font">Font Family</label>
+          <select id="m1-font">
+            <option value="kufi">Kufi</option>
+            <option value="ruqaa">Ruqaa</option>
+            <option value="thuluth">Thuluth</option>
+          </select>
+        </div>
+      </div>
+
+      <button class="btn-save" id="save-m1-btn" onclick="saveM1()">
+        <div class="spinner"></div>
+        <span class="btn-label">Save Message 1</span>
+      </button>
+    </div>
+
+    <div class="card" data-tab="m2" hidden>
+      <div class="card-header">
+        <div class="card-icon purple">✧</div>
+        <div>
+          <div class="card-title">Message 2 — Bottom Display</div>
+          <div class="card-desc">The secondary Arabic text shown below the clock</div>
+        </div>
+      </div>
+
+      <div class="form-row single">
+        <div class="form-field">
+          <label for="m2-text">Text</label>
+          <textarea id="m2-text" rows="3" dir="rtl" placeholder="Arabic text..."></textarea>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="m2-font-size">Font Size</label>
+          <input type="number" id="m2-font-size" min="12" max="120" step="1" placeholder="42" />
+        </div>
+        <div class="form-field">
+          <label for="m2-font">Font Family</label>
+          <select id="m2-font">
+            <option value="kufi">Kufi</option>
+            <option value="ruqaa">Ruqaa</option>
+            <option value="thuluth">Thuluth</option>
+          </select>
+        </div>
+      </div>
+
+      <button class="btn-save" id="save-m2-btn" onclick="saveM2()">
+        <div class="spinner"></div>
+        <span class="btn-label">Save Message 2</span>
+      </button>
+    </div>
+
+    <div class="card" data-tab="hijri" hidden>
+      <div class="card-header">
+        <div class="card-icon teal">🌙</div>
+        <div>
+          <div class="card-title">Hijri Date Offset</div>
+          <div class="card-desc">Adjust the displayed Hijri date by ± days</div>
+        </div>
+      </div>
+
+      <div class="hijri-controls">
+        <button class="offset-btn" onclick="changeOffset(-1)">−</button>
+        <div>
+          <div class="offset-display" id="offset-display">0</div>
+          <div class="offset-label">day offset</div>
+        </div>
+        <button class="offset-btn" onclick="changeOffset(+1)">+</button>
+      </div>
+
+      <div class="divider"></div>
+
+      <button class="btn-save" id="save-hijri-btn" onclick="saveHijri()">
+        <div class="spinner"></div>
+        <span class="btn-label">Save Hijri Offset</span>
+      </button>
+    </div>
+
+    </div>
+
+    <div class="card" data-tab="settings admin" data-not-support="1" hidden>
+      <div class="card-header">
+        <div class="card-icon blue">⬆</div>
+        <div>
+          <div class="card-title">App Update — <span class="current-app" id="update-app-name">MZScreen</span></div>
+          <div class="card-desc" id="update-desc"></div>
+        </div>
+      </div>
+
+      <div id="gate-row">
+        <div class="form-row single">
+          <div class="form-field">
+            <label for="gate-enabled" style="display:flex;align-items:center;gap:10px;cursor:pointer">
+              <input type="checkbox" id="gate-enabled" style="width:auto" />
+              Update gate enabled (when off, no update prompt is ever shown)
+            </label>
+          </div>
+        </div>
+        <button class="btn-save" id="save-gate-btn" onclick="saveGate()">
+          <div class="spinner"></div>
+          <span class="btn-label">Save gate</span>
+        </button>
+        <div class="divider"></div>
+      </div>
+
+      <div class="form-row single">
+        <div class="form-field">
+          <label for="lv-input">Latest Version (LV)</label>
+          <input type="text" id="lv-input" placeholder="2026.11.02" dir="ltr" />
+        </div>
+      </div>
+      <button class="btn-save" id="save-lv-btn" onclick="saveLV()">
+        <div class="spinner"></div>
+        <span class="btn-label">Save LV</span>
+      </button>
+
+    </div>
+
+    <div id="islamic-only" style="display:none"></div>
+
+    <div class="card" data-tab="settings admin" data-owner-only="1" hidden>
+      <div class="card-header">
+        <div class="card-icon purple">👤</div>
+        <div>
+          <div class="card-title">Admins — <span class="current-app" id="admins-app"></span></div>
+          <div class="card-desc">owner: everything in both apps · editor and support: this app only</div>
+        </div>
+      </div>
+      <div id="admins-body"></div>
+    </div>
+  </div>
+</div>
+
+
+<script>
+  function __cpFail() {
+    var b = document.getElementById("login-error");
+    if (b) { b.textContent = "Could not load Firebase. Check your internet connection and open this page from a normal browser (https:// or a local server), not an embedded preview."; b.style.display = "block"; }
+  }
+  window.handleLogin = __cpFail; window.handleLogout = __cpFail;
+</script>
+
+
+<script src="firebase-config.js"></script>
+
+<script type="module" src="cp.js"></script>
+<script type="module" src="mzislamic.js"></script>
+</body>
+</html>

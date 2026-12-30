@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://2mzya.github.io/MZApps/sitemap.xml

@@ -1,0 +1,126 @@
+{
+ "version": 1,
+ "source": "Quranpedia",
+ "items": [
+  {
+   "id": "muyassar",
+   "apiId": 2012,
+   "ar": "التفسير الميسر",
+   "en": "Al-Tafsir al-Muyassar",
+   "authorAr": "مجمع الملك فهد لطباعة المصحف الشريف",
+   "authorEn": "King Fahd Complex",
+   "language": "ar",
+   "source": "نصوص التفاسير عبر Quranpedia",
+   "sourceEn": "Tafsir texts via Quranpedia",
+   "hidden": false
+  },
+  {
+   "id": "mukhtasar",
+   "apiId": 2003,
+   "ar": "المختصر في تفسير القرآن الكريم",
+   "en": "Al-Mukhtasar fi Tafsir al-Quran",
+   "authorAr": "مركز تفسير للدراسات القرآنية",
+   "authorEn": "Tafsir Center for Quranic Studies",
+   "language": "ar",
+   "source": "نصوص التفاسير عبر Quranpedia",
+   "sourceEn": "Tafsir texts via Quranpedia",
+   "hidden": false
+  },
+  {
+   "id": "jalalayn",
+   "apiId": 272,
+   "ar": "تفسير الجلالين",
+   "en": "Tafsir al-Jalalayn",
+   "authorAr": "جلال الدين المحلي وجلال الدين السيوطي",
+   "authorEn": "Al-Mahalli and As-Suyuti",
+   "language": "ar",
+   "source": "نصوص التفاسير عبر Quranpedia",
+   "sourceEn": "Tafsir texts via Quranpedia",
+   "hidden": false
+  },
+  {
+   "id": "saadi",
+   "apiId": 3,
+   "ar": "تفسير السعدي",
+   "en": "Tafsir as-Saadi",
+   "authorAr": "عبد الرحمن بن ناصر السعدي",
+   "authorEn": "Abd al-Rahman as-Saadi",
+   "language": "ar",
+   "source": "نصوص التفاسير عبر Quranpedia",
+   "sourceEn": "Tafsir texts via Quranpedia",
+   "hidden": false
+  },
+  {
+   "id": "baghawi",
+   "apiId": 2,
+   "ar": "تفسير البغوي",
+   "en": "Tafsir al-Baghawi",
+   "authorAr": "الحسين بن مسعود البغوي",
+   "authorEn": "Al-Husayn al-Baghawi",
+   "language": "ar",
+   "source": "نصوص التفاسير عبر Quranpedia",
+   "sourceEn": "Tafsir texts via Quranpedia",
+   "hidden": false
+  },
+  {
+   "id": "ibn-kathir",
+   "apiId": 136,
+   "ar": "تفسير ابن كثير",
+   "en": "Tafsir Ibn Kathir",
+   "authorAr": "إسماعيل بن عمر بن كثير",
+   "authorEn": "Ismail ibn Kathir",
+   "language": "ar",
+   "source": "نصوص التفاسير عبر Quranpedia",
+   "sourceEn": "Tafsir texts via Quranpedia",
+   "hidden": false
+  },
+  {
+   "id": "qurtubi",
+   "apiId": 366,
+   "ar": "تفسير القرطبي",
+   "en": "Tafsir al-Qurtubi",
+   "authorAr": "محمد بن أحمد القرطبي",
+   "authorEn": "Muhammad al-Qurtubi",
+   "language": "ar",
+   "source": "نصوص التفاسير عبر Quranpedia",
+   "sourceEn": "Tafsir texts via Quranpedia",
+   "hidden": false
+  },
+  {
+   "id": "tabari",
+   "apiId": 4,
+   "ar": "تفسير الطبري",
+   "en": "Tafsir at-Tabari",
+   "authorAr": "محمد بن جرير الطبري",
+   "authorEn": "Muhammad ibn Jarir at-Tabari",
+   "language": "ar",
+   "source": "نصوص التفاسير عبر Quranpedia",
+   "sourceEn": "Tafsir texts via Quranpedia",
+   "hidden": false
+  },
+  {
+   "id": "tahrir",
+   "apiId": 184,
+   "ar": "التحرير والتنوير",
+   "en": "Al-Tahrir wa al-Tanwir",
+   "authorAr": "محمد الطاهر بن عاشور",
+   "authorEn": "Muhammad at-Tahir ibn Ashur",
+   "language": "ar",
+   "source": "نصوص التفاسير عبر Quranpedia",
+   "sourceEn": "Tafsir texts via Quranpedia",
+   "hidden": false
+  },
+  {
+   "id": "mukhtasar-en",
+   "apiId": 27824,
+   "ar": "المختصر بالإنجليزية",
+   "en": "Al-Mukhtasar (English)",
+   "authorAr": "مركز تفسير للدراسات القرآنية",
+   "authorEn": "Tafsir Center for Quranic Studies",
+   "language": "en",
+   "source": "نصوص التفاسير عبر Quranpedia",
+   "sourceEn": "Tafsir texts via Quranpedia",
+   "hidden": false
+  }
+ ]
+}

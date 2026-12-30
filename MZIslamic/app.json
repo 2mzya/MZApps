@@ -1,0 +1,297 @@
+{
+ "name": "MZIslamic",
+ "order": 1,
+ "icon": "icon.svg",
+ "tagline": "Your complete Islamic life companion",
+ "description": "MZIslamic: the complete Mushaf with English translation and in-app tafsirs, downloadable riwayat in the Mushaf settings, Haramain live streams and an archive of sermons, talks and prayers played in the app, prayer times and adhan, adhkar, named khatmahs managed from the home screen, a fully translated Sunan, Tathaqqaf and Stories library, worship tracking with interconnected statistics, tajweed lessons, a comprehensive quiz, a Hajj and Umrah companion, on-device voice recitation, and home-screen widgets. Free, no ads, no account, in Arabic and English, and it opens straight from cache with no internet.",
+ "googlePlay": "https://play.google.com/store/apps/details?id=com.mz.islamic",
+ "chips": [
+  "Free, no ads",
+  "No account",
+  "Arabic & English",
+  "Haramain in-app",
+  "Works offline from cache",
+  "14 My Journey sections"
+ ],
+ "groups": [
+  {
+   "title": "Holy Quran",
+   "features": [
+    {
+     "title": "Complete Mushaf with English translation",
+     "summary": "Clear Mushaf pages, the golden page number, and an English translation for every verse.",
+     "how": "Read by page-flipping or vertical scrolling with optional auto-scroll and speed. Navigate by surah, juz, hizb or page; Mushaf settings sit at the top of the surah list, and a three-dot button at the top of the Mushaf page holds its settings, listening, index and go-to."
+    },
+    {
+     "title": "Tafsirs inside the app",
+     "summary": "Ten tafsir books in the same in-app reader as the main tafsir.",
+     "how": "Switch between Muyassar, Mukhtasar, Jalalayn, Saadi, Baghawi, Ibn Kathir, Qurtubi, Tabari, Tahrir wa Tanwir and the English Mukhtasar, move between verses, and copy or share without leaving the app.",
+     "tag": "Needs internet once per verse, then cached"
+    },
+    {
+     "title": "Downloadable riwayat mushafs",
+     "summary": "Warsh, Qalun, Shubah, Duri, Susi, Bazzi and Qunbul alongside the default Hafs.",
+     "how": "Riwayat live only in the main Mushaf settings: download a riwaya with its font, read it offline in the main Mushaf itself in the same format, switch back to Hafs, and delete it any time."
+    },
+    {
+     "title": "Search, bookmarks & highlights",
+     "summary": "Search by word, surah, verse, juz or page, and save what matters where you read it.",
+     "how": "Save buttons stay where you save — Mushaf, verse actions, adhkar, hadith, the Forty Nawawi, the 99 Names and Library topics — while everything saved is viewed and managed in one tabbed Saved section in My Journey, with a counter on each tab."
+    },
+    {
+     "title": "Audio Quran with your chosen reciter",
+     "summary": "Your chosen default reciter plays everywhere audio is heard.",
+     "how": "Listen in the Mushaf, the audio Quran and memorisation, repeat a surah, set a sleep timer and listen with the screen off, with lock-screen controls and fullscreen players.",
+     "tag": "Needs internet to stream or download"
+    },
+    {
+     "title": "Voice recitation check",
+     "summary": "Recite from memory and see word-by-word corrections, on your device.",
+     "how": "On-device speech recognition checks your reading after you download the Arabic model once. Your voice is not sent to a server.",
+     "tag": "Arabic model downloads once"
+    },
+    {
+     "title": "Share a verse as image or text",
+     "summary": "Design a verse image in the app identity, without leaving the Mushaf.",
+     "how": "Share opens a bottom sheet with Image and Text tabs to preview and edit: ayah range, optional English translation, optional tafsir and its type shown or hidden, font and size. Saved images go to the MZIslamic folder on your device."
+    }
+   ]
+  },
+  {
+   "title": "Home",
+   "features": [
+    {
+     "title": "Khatmahs and wird on the home screen",
+     "summary": "All your named khatmahs swipeable on the home screen, each with its own wird.",
+     "how": "Create a khatmah, edit its name and days, restart or delete it, tap Continue reading to open the Mushaf at its position, or mark the wird done — the two buttons side by side. Each khatmah has its own reminder or alarm set from the khatmah itself."
+    },
+    {
+     "title": "Dhikr, hadith and sunnah of the day",
+     "summary": "Three daily cards on the home screen.",
+     "how": "A dhikr, a hadith and a sunnah from the Library change every day; tapping the sunnah opens its Library topic."
+    },
+    {
+     "title": "Next prayer and daily cards",
+     "summary": "Countdown to the next prayer with the Hijri and Gregorian date.",
+     "how": "The date keeps its classic Ruqaa style while the rest of the app uses one unified font you can change."
+    }
+   ]
+  },
+  {
+   "title": "The Two Holy Mosques",
+   "features": [
+    {
+     "title": "Haramain live streams",
+     "summary": "Live broadcasts from Masjid al-Haram and the Prophet's Mosque, played inside the app.",
+     "how": "Open My Journey, Haramain, Live and watch in fullscreen without leaving MZIslamic."
+    },
+    {
+     "title": "Haramain archive",
+     "summary": "74 Friday sermons, talks and prayers from Makkah and Madinah, video and audio only.",
+     "how": "Filter by classification, place, file type and speaker. Everything plays inside the app with fullscreen; recitations live in the audio Mushaf, so they are not repeated here."
+    }
+   ]
+  },
+  {
+   "title": "My Journey — 14 sections",
+   "features": [
+    {
+     "title": "Worship tracker with interconnected statistics",
+     "summary": "Worship, fasting, charity and statistics merged in one section.",
+     "how": "Log prayers and sunnah, fasted days, charity and personal goals; statistics connect prayers, adhkar, wird, sunnah, Al-Kahf, memorisation, fasting, charity, tasbeeh and goals for one period."
+    },
+    {
+     "title": "Download all your data",
+     "summary": "A circular download button at the bottom of Statistics.",
+     "how": "Choose PDF, JSON, CSV or text, then download or share. The file is fully readable, organised by section with the app logo, and saved in the MZIslamic folder."
+    },
+    {
+     "title": "Learn Tajweed",
+     "summary": "Eight lessons from articulation points to stopping and starting.",
+     "how": "Concise rules with Quran examples that open in the Mushaf, exercises, and saved lesson progress."
+    },
+    {
+     "title": "Comprehensive quiz",
+     "summary": "Questions from the whole app, not only the Quran.",
+     "how": "Choose topics, question count and difficulty; questions cover the Quran, Library, hadith and the Forty Nawawi, adhkar, the 99 Names, manasik and occasions, with no question repeated in a round and a history of past rounds."
+    },
+    {
+     "title": "Saved, in tabs",
+     "summary": "Everything you saved, in one place.",
+     "how": "Tabs for Quran, Library, Hadith, Adhkar and Duas, the 99 Names and Haramain, each with its counter."
+    },
+    {
+     "title": "Memorisation, tasbeeh, qibla & calendar",
+     "summary": "Memorisation plans, digital tasbeeh with vibration, qibla compass with calibration help, and the Hijri calendar with occasions.",
+     "how": "Set a memorisation target and revision dates, count dhikr with targets, calibrate the compass when accuracy is weak, and see upcoming occasions."
+    },
+    {
+     "title": "Rafiq al-Manasik",
+     "summary": "An interactive Hajj and Umrah companion.",
+     "how": "Follow the manasik stages with checklists, duas, a documented reference for every step, and progress tracking. Quran references open inside the app."
+    },
+    {
+     "title": "Zakat, will, debts & inheritance",
+     "summary": "Zakat calculator, and your will and debts with an inheritance calculator inside it.",
+     "how": "Estimate zakat, record your will and debts, and calculate inheritance shares with exact fractions as guidance, not a fatwa."
+    }
+   ]
+  },
+  {
+   "title": "The Library",
+   "features": [
+    {
+     "title": "Sunan, Tathaqqaf & Stories in one library",
+     "summary": "408 stories, 369 sunan and 1039 Tathaqqaf topics, fully translated into English.",
+     "how": "Every topic has a structured Arabic text, an English summary and documented sources, with the 99 Names of Allah inside Tathaqqaf and the Forty Nawawi inside Hadith — nothing duplicated."
+    },
+    {
+     "title": "One reading mode for Mushaf and Library",
+     "summary": "A single comfortable reading mode shared by both.",
+     "how": "Turn it on in Settings, in the Mushaf settings or in a Library topic; it is one shared state everywhere."
+    }
+   ]
+  },
+  {
+   "title": "Prayer, Adhkar & Widgets",
+   "features": [
+    {
+     "title": "Prayer times, adhan & reminders",
+     "summary": "Times calculated on your device, with adhan and reminders in one identity.",
+     "how": "Choose a calculation method, fine-tune each prayer, and pick adhan sounds. Duha and Witr reminders sit with the prayer notifications and are on automatically, as are morning and evening adhkar reminders; the Al-Kahf reminder time is selectable, and a prayer-time-ending reminder is on by default."
+    },
+    {
+     "title": "Adhkar, duas & hadith",
+     "summary": "Morning, evening and sleep adhkar, duas and hadith chapters with references.",
+     "how": "The Forty Nawawi sits inside Hadith. Save favourites where you read them and view them in Saved."
+    },
+    {
+     "title": "Seven home-screen widgets",
+     "summary": "Next prayer, prayer times, daily wird, khatmah progress, dhikr and hadith of the day, Hijri date and occasions, and shortcuts.",
+     "how": "Widgets carry the app identity, are resizable, and open the right place in one tap."
+    },
+    {
+     "title": "General announcements",
+     "summary": "General MZIslamic announcements arrive in the notification shade, outside the app.",
+     "how": "Tapping an announcement opens its section in the app, and you can turn announcements off any time in Settings.",
+     "tag": "Optional, on by default"
+    }
+   ]
+  },
+  {
+   "title": "Made for everyone",
+   "features": [
+    {
+     "title": "Arabic & English, one unified font",
+     "summary": "The whole app in either language with one identity everywhere.",
+     "how": "Choose the app font, Kufi or Ruqaa, and its size in Settings; the home date keeps its classic Ruqaa style. Everything that does not need a full page opens as a bottom sheet."
+    },
+    {
+     "title": "Website data with cache, offline first",
+     "summary": "Content syncs from the website and is cached on your device.",
+     "how": "The first download shows its size with a moving progress bar. After that, with no internet the app opens directly from cache with no loading screen and no update check. Quran files come from their official source, and once the Mushaf is downloaded it is not re-checked."
+    },
+    {
+     "title": "Your data stays with you",
+     "summary": "No accounts, no ads, no tracking.",
+     "how": "Bookmarks, khatmahs, trackers and settings stay on your device, with full backup and restore, and readable data download from Statistics."
+    },
+    {
+     "title": "References & rights in Settings",
+     "summary": "Every source listed once, with where it is used.",
+     "how": "The app website and its maker come first, then the Quran sources, tafsirs, library sources, Haramain, reciters, fonts and libraries — each source a single entry."
+    }
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "name": "Home",
+   "summary": "Next prayer with countdown, swipeable khatmahs with Continue reading and wird done, and dhikr, hadith and sunnah of the day."
+  },
+  {
+   "name": "Quran",
+   "summary": "Mushaf with English translation, in-app tafsirs, riwayat in its settings, search, saved verses and audio with your chosen reciter."
+  },
+  {
+   "name": "Prayer",
+   "summary": "Daily prayer times, location, calculation method, adhan, and Duha, Witr and prayer-ending reminders."
+  },
+  {
+   "name": "Azkar",
+   "summary": "Adhkar, duas and hadith, including the Forty Nawawi, with save buttons where you read."
+  },
+  {
+   "name": "My Journey",
+   "summary": "Fourteen sections: worship tracker, Haramain, Library, tasbeeh, memorisation, Learn Tajweed, Saved, qibla, Islamic calendar, comprehensive quiz, Rafiq al-Manasik, zakat calculator, will and debts with inheritance, and settings."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is MZIslamic really free?",
+   "a": "Yes. It is free, has no ads and no in-app purchases, and does not need an account."
+  },
+  {
+   "q": "Does the app collect or upload my data?",
+   "a": "No. Bookmarks, khatmahs, trackers and settings stay on your device. Your location is used on the device for prayer times and qibla. See the [Terms & Privacy Policy](privacy/) for details."
+  },
+  {
+   "q": "Does it work without internet?",
+   "a": "Yes. After the first download, with no internet the app opens directly from cache with no loading screen and no update check: Mushaf, prayer times, qibla, adhkar, trackers and downloaded content all work. Internet is needed for live streams, streaming or downloading audio and riwayat, and first-time sync."
+  },
+  {
+   "q": "Do Haramain videos and audios play inside the app?",
+   "a": "Yes. Live streams and every archive video and audio play inside MZIslamic with fullscreen, filtered by classification, place, file type and speaker. The archive holds sermons, talks and prayers; recitations are in the audio Mushaf."
+  },
+  {
+   "q": "How does the voice recitation check work?",
+   "a": "It uses on-device speech recognition after you download the Arabic model once. Your voice is processed on the phone and is not sent to a server."
+  },
+  {
+   "q": "Why are my prayer times a minute or two different from my mosque?",
+   "a": "Times are calculated on your device from your location and chosen method. Pick your country's method, then fine-tune each prayer by minutes."
+  },
+  {
+   "q": "How do I move my data to a new phone?",
+   "a": "Use **Settings, Backup & restore** to copy your data and restore it on the new phone; restore replaces the current data. You can also download all your data readably as PDF, JSON, CSV or text from Statistics in the worship tracker."
+  }
+ ],
+ "permissions": [
+  {
+   "name": "Location",
+   "why": "Prayer times and qibla, processed on your device and never sent."
+  },
+  {
+   "name": "Notifications",
+   "why": "Adhan, wird, adhkar and reminders."
+  },
+  {
+   "name": "Exact alarms",
+   "why": "To fire adhan and reminders on time."
+  },
+  {
+   "name": "Microphone",
+   "why": "On-device voice recitation check only, and only when you start it."
+  },
+  {
+   "name": "Internet",
+   "why": "Sync website content with cache, live streams, downloads you ask for, and update checks."
+  },
+  {
+   "name": "Foreground service (media playback)",
+   "why": "Keep recitation playing with the screen off."
+  },
+  {
+   "name": "Run at startup",
+   "why": "Reschedule adhan and reminders after a reboot."
+  },
+  {
+   "name": "Storage (Android 9 and older)",
+   "why": "Save the verse images you export."
+  },
+  {
+   "name": "Vibration & wake lock",
+   "why": "Tasbeeh, alerts and keeping the screen on while reading."
+  }
+ ]
+}
